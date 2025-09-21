@@ -1,0 +1,52 @@
+/* Estilos Inosuke con Aura */
+:root{
+  --bg:#060b16;
+  --card:#0b1220;
+  --accent1:#7c3aed;
+  --accent2:#06b6d4;
+  --muted:#9aa4b2;
+  --btn-glow:0 8px 30px rgba(124,58,237,0.2);
+}
+html,body{margin:0;height:100%;font-family:Arial, sans-serif;color:#e9f2fb}
+.page{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+.card{background:rgba(255,255,255,0.04);padding:24px;border-radius:14px;box-shadow:0 6px 30px rgba(0,0,0,0.5);max-width:900px;width:100%}
+.title{text-align:center;color:var(--accent1);font-size:2rem;margin:0 0 1rem}
+.lead{font-size:1.1rem;line-height:1.5}
+.actions{display:flex;justify-content:center;gap:1rem;margin-top:1rem}
+.btn{padding:0.7rem 1.2rem;border-radius:10px;border:none;cursor:pointer;font-weight:bold;color:#fff;background:linear-gradient(90deg,var(--accent2),var(--accent1));box-shadow:var(--btn-glow)}
+.btn-no{position:relative}
+.q{text-align:center;margin-bottom:1rem}
+.hero{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.message{flex:1}
+#floating-hearts{position:relative;min-height:120px}
+.heart{position:absolute;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff,transparent 40%),linear-gradient(45deg,#ff0080,#7c3aed);animation:floating 3.5s linear infinite}
+@keyframes floating{0%{transform:translateY(0) scale(.9);opacity:1}100%{transform:translateY(-220px) scale(1.2);opacity:0}}
+
+/* Aura estilo Inosuke */
+.inosuke-art img,
+.inosuke-hero img {
+  animation: aura-shake 2s infinite ease-in-out;
+  filter: drop-shadow(0 0 15px rgba(124,58,237,0.7))
+          drop-shadow(0 0 30px rgba(6,182,212,0.6));
+}
+
+@keyframes aura-shake {
+  0%, 100% { transform: translate(0,0) scale(1); }
+  25% { transform: translate(2px,-2px) scale(1.02); }
+  50% { transform: translate(-2px,2px) scale(0.98); }
+  75% { transform: translate(2px,2px) scale(1.01); }
+}
+
+/* Fondo con aura dinámica */
+body {
+  background: radial-gradient(circle at 50% 50%, rgba(6,182,212,0.15), transparent 60%),
+              radial-gradient(circle at 20% 20%, rgba(124,58,237,0.15), transparent 50%),
+              linear-gradient(180deg, #060b16, #020617);
+  background-size: 200% 200%;
+  animation: bg-aura 6s infinite alternate;
+}
+
+@keyframes bg-aura {
+  from { background-position: 0% 50%; }
+  to   { background-position: 100% 50%; }
+}
